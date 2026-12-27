@@ -55,7 +55,7 @@
 			restore_style(table);
 		}
 
-		document.removeEventListener('keydown', handle_keydown);
+		window.removeEventListener('keydown', handle_keydown, true);
 	}
 
 	function handle_mouseenter(event) {
@@ -88,6 +88,7 @@
 		}
 
 		cleanup();
+		console.log('Table selection cancelled.');
 	}
 
 	const tables = document.querySelectorAll('table');
@@ -110,5 +111,5 @@
 		table.addEventListener('click', handle_click);
 	}
 
-	document.addEventListener('keydown', handle_keydown);
+	window.addEventListener('keydown', handle_keydown, true);
 })();
