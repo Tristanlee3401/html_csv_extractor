@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Table Export Test</title>
+	<style>
+		body {
+			font-family: sans-serif;
+			margin: 40px;
+		}
+
+		table {
+			border-collapse: collapse;
+			margin-bottom: 30px;
+			width: 100%;
+		}
+
+		th, td {
+			border: 1px solid #ccc;
+			padding: 10px;
+			text-align: left;
+		}
+
+		th {
+			background: #eee;
+		}
+	</style>
+</head>
+<body>
+	<h1>Table Export Test</h1>
+
+	<h2>1. Employees</h2>
+	<table>
+		<tr><th>Name</th><th>Department</th></tr>
+		<tr><td>Alice</td><td>Engineering</td></tr>
+		<tr><td>Bob</td><td>Finance</td></tr>
+		<tr><td>Charlie</td><td>Marketing</td></tr>
+	</table>
+
+	<h2>2. Products</h2>
+	<table>
+		<tr><th>Product</th><th>Price</th><th>Stock</th></tr>
+		<tr><td>Keyboard</td><td>89.99</td><td>42</td></tr>
+		<tr><td>Mouse</td><td>39.99</td><td>18</td></tr>
+		<tr><td>Monitor</td><td>399.99</td><td>7</td></tr>
+		<tr><td>Headphones</td><td>129.99</td><td>23</td></tr>
+	</table>
+
+	<h2>3. Programming Languages</h2>
+	<table>
+		<tr><th>Language</th><th>Year</th><th>Paradigm</th></tr>
+		<tr><td>C</td><td>1972</td><td>Procedural</td></tr>
+		<tr><td>Python</td><td>1991</td><td>Multi-paradigm</td></tr>
+		<tr><td>Go</td><td>2009</td><td>Concurrent</td></tr>
+		<tr><td>Rust</td><td>2010</td><td>Systems</td></tr>
+		<tr><td>JavaScript</td><td>1995</td><td>Multi-paradigm</td></tr>
+	</table>
+
+	<h2>4. Special Characters</h2>
+	<table>
+		<tr><th>Input</th><th>Expected CSV value</th></tr>
+		<tr><td>Normal text</td><td>Simple value</td></tr>
+		<tr><td>Contains, comma</td><td>Comma, inside value</td></tr>
+		<tr><td>Contains "quotes"</td><td>Escaped "quotes"</td></tr>
+		<tr><td>Unicode</td><td>你好世界 🌏 café</td></tr>
+	</table>
+</body>
+</html>
